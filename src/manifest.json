@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit Video Downloader for Chrome",
+  "version": "1.0.0",
+  "description": "Download the best available video from the current Reddit post in one click.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "downloads", "offscreen"],
+  "host_permissions": ["https://v.redd.it/*", "https://packaged-media.redd.it/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "icons": { "128": "icon.png" },
+  "action": {
+    "default_title": "Download Reddit video",
+    "default_icon": "icon.png"
+  }
+}

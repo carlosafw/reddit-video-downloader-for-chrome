@@ -1,0 +1,15 @@
+{
+  "name": "reddit-video-downloader-for-chrome",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "mediabunny": "1.66.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
